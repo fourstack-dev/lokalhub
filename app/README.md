@@ -1,0 +1,1 @@
+Kod aplikacji LokalHub.
